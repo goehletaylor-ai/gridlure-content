@@ -3976,6 +3976,524 @@
       }
     },
     {
+      "date": "2027-01-03",
+      "theme": "Quadrantid meteor shower; Drinking Straw Day",
+      "puzzles": {
+        "10": {
+          "name": "Milkshake",
+          "caption": "A strawberry milkshake with whipped cream, a cherry, and a straw.",
+          "art": [
+            "...Ac.Bsss",
+            "..CwwwsB..",
+            ".wCCCCwwC.",
+            "wwCwwwCCCC",
+            ".Dhpppppp.",
+            ".pEpDDDDp.",
+            ".phpDDDDp.",
+            "..DhpDDp..",
+            "..DhDDDp..",
+            ".bbFFFFbb."
+          ],
+          "ink": {
+            "c": "C1121F",
+            "s": "339AF0",
+            "w": "FFF1E6",
+            "p": "F783AC",
+            "h": "FFC9DE",
+            "b": "ADB5BD"
+          },
+          "backdrop": {
+            "A": "C1121F",
+            "B": "339AF0",
+            "C": "FFF1E6",
+            "D": "F783AC",
+            "E": "FFC9DE",
+            "F": "ADB5BD"
+          }
+        },
+        "15": {
+          "name": "Meteor",
+          "caption": "A blazing meteor over the pines. The Quadrantids peak tonight!",
+          "art": [
+            "NNKNNNNNNNNNooA",
+            "NNNNNNNNKNoAooA",
+            "NNNNNKNNNooAyAN",
+            "NNNNNNNoooAyoNN",
+            "NKNNNNAoAByAoNN",
+            "NNNNyBByyyoANNN",
+            "NNNyywwyyBoNNKN",
+            "NNNywCCwyyNNNNN",
+            "NNNywCCCyyNNNDN",
+            "gNNyywwyBNKNgDD",
+            "ggNNyByyNNNDgDD",
+            "gDDNNNNgNNgDDgD",
+            "ggDggNgDgDggDgg",
+            "DgDDDggDgDgDggg",
+            "gggggggggggDDgg"
+          ],
+          "ink": {
+            "w": "FFF3BF",
+            "y": "FFD43B",
+            "o": "F76707",
+            "g": "2B8A3E"
+          },
+          "backdrop": {
+            "A": "F76707",
+            "B": "FFD43B",
+            "C": "FFF3BF",
+            "D": "2B8A3E",
+            "N": "1B2A5C",
+            "K": "A5D8FF"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-04",
+      "theme": "Trivia Day; Spaghetti Day",
+      "puzzles": {
+        "10": {
+          "name": "Question Mark",
+          "caption": "A big question mark for Trivia Day. Got the answer?",
+          "art": [
+            "..AApppp..",
+            ".AAppAApd.",
+            "AApddBdpAB",
+            "pppB..AApd",
+            ".dB...AApB",
+            "....Apppd.",
+            "...ppAd...",
+            "..........",
+            "...pppd...",
+            "...Appd..."
+          ],
+          "ink": {
+            "p": "7048E8",
+            "d": "4C2AB8"
+          },
+          "backdrop": {
+            "A": "7048E8",
+            "B": "4C2AB8"
+          }
+        },
+        "15": {
+          "name": "Spaghetti",
+          "caption": "A big bowl of spaghetti and meatballs.",
+          "art": [
+            "............kAA",
+            "...mBmm....kk..",
+            "..mMMmBB..kk...",
+            "..mMmBBBCAkmmm.",
+            ".DBmBBBCCrBMMmB",
+            "yDyBmmCrCrmMmBm",
+            "yYyDrrCrrCCBmmy",
+            "yyEyyCCYDrrDyEy",
+            "yyyYyyyDEyyDYyD",
+            "bFbbbFFbbbbbbFF",
+            "bFwFbwFFwFbwbFF",
+            ".FbwbbGFbwbFwb.",
+            ".FbbFFbbFbFFbF.",
+            "..bbFbFbFFFbb..",
+            "....bbbbFFF...."
+          ],
+          "ink": {
+            "k": "868E96",
+            "m": "7F4F24",
+            "M": "A9714B",
+            "r": "D62828",
+            "y": "FFD43B",
+            "Y": "F08C00",
+            "b": "1C7ED6",
+            "w": "F8F9FA"
+          },
+          "backdrop": {
+            "A": "868E96",
+            "B": "7F4F24",
+            "C": "D62828",
+            "D": "FFD43B",
+            "E": "F08C00",
+            "F": "1C7ED6",
+            "G": "F8F9FA"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "theme": "National Bird Day",
+      "puzzles": {
+        "10": {
+          "name": "Cardinal",
+          "caption": "A bright red cardinal on a branch, for National Bird Day.",
+          "art": [
+            "...rr.....",
+            "..AArA....",
+            ".rArBrr...",
+            "ooBkrAAA..",
+            ".CkkrArrA.",
+            "..rrArEDrr",
+            "..AArDEEDr",
+            "...AAADDED",
+            "FbbbbbFFED",
+            ".bF..bbbbE"
+          ],
+          "ink": {
+            "r": "E03131",
+            "D": "A61E1E",
+            "k": "212529",
+            "o": "FF922B",
+            "b": "7F5539"
+          },
+          "backdrop": {
+            "A": "E03131",
+            "B": "212529",
+            "C": "FF922B",
+            "E": "A61E1E",
+            "F": "7F5539"
+          }
+        },
+        "15": {
+          "name": "Toucan",
+          "caption": "A toucan showing off its colorful bill.",
+          "art": [
+            ".......kkkkkk..",
+            ".ooAAookkBBBkk.",
+            "oAAAAoBwwBBkkBk",
+            "oooooAkwCBBBkBk",
+            "AoyyyyDDDwkkBBk",
+            "kEE..DDDDDkBBBk",
+            "kk...wwwwDkBBkk",
+            ".....wwDDDkBBBk",
+            "Fg....wwDkkBBBk",
+            "FgF....kkkkkBBk",
+            ".gFg....kBBBkkB",
+            "bbbbbGbbEGybGGb",
+            "bbbbbbbbGGGbbbb",
+            ".ggg......BkBkk",
+            "FFF........HrkB"
+          ],
+          "ink": {
+            "k": "212529",
+            "w": "F8F9FA",
+            "o": "FF922B",
+            "y": "FFD43B",
+            "b": "7F5539",
+            "g": "2F9E44",
+            "r": "E03131"
+          },
+          "backdrop": {
+            "A": "FF922B",
+            "B": "212529",
+            "C": "1C7ED6",
+            "D": "F8F9FA",
+            "E": "FFD43B",
+            "F": "2F9E44",
+            "G": "7F5539",
+            "H": "E03131"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "theme": "CES opens in Las Vegas",
+      "puzzles": {
+        "10": {
+          "name": "Television",
+          "caption": "A classic TV with rabbit ears. CES opens in Las Vegas today!",
+          "art": [
+            ".aa....AA.",
+            "...aaaa...",
+            "bbbbBBbbBB",
+            "bsCswssBDB",
+            "bsCEwECbbb",
+            "bsCsCCCbkb",
+            "bCggCCsbbB",
+            "BFgFgggbDb",
+            "BBbbbbbBbb",
+            ".BB....bb."
+          ],
+          "ink": {
+            "a": "868E96",
+            "b": "9C5F2E",
+            "s": "74C0FC",
+            "w": "F8F9FA",
+            "g": "51CF66",
+            "k": "FFD43B"
+          },
+          "backdrop": {
+            "A": "868E96",
+            "B": "9C5F2E",
+            "C": "74C0FC",
+            "D": "FFD43B",
+            "E": "F8F9FA",
+            "F": "51CF66"
+          }
+        },
+        "15": {
+          "name": "Headphones",
+          "caption": "Big headphones with a tune playing.",
+          "art": [
+            "...pppAppppp...",
+            "..pAppppppppp..",
+            ".ppp.......pAA.",
+            "ppp..nnnnn..ppp",
+            "pp...nnnnn...pp",
+            "pp...n...n...pp",
+            "Ap...n...B...pp",
+            "ddd..n...n..dCd",
+            "Cccdnn..Bn.dccC",
+            "dDDcnn..Bn.cccd",
+            "dDccd.....dccDd",
+            "dcDDd.....dcDcd",
+            "dcccd.....dcccd",
+            "dcDdC.....ddccd",
+            ".Cdd.......Cdd."
+          ],
+          "ink": {
+            "p": "7048E8",
+            "d": "343A40",
+            "c": "FF6B6B",
+            "n": "FAB005"
+          },
+          "backdrop": {
+            "A": "7048E8",
+            "B": "FAB005",
+            "C": "343A40",
+            "D": "FF6B6B"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-07",
+      "theme": "Galileo first sees Jupiter's moons (1610); National Bobblehead Day",
+      "puzzles": {
+        "10": {
+          "name": "Bobblehead",
+          "caption": "A big-headed bobblehead. Go on, give it a tap.",
+          "art": [
+            "..cccAAA..",
+            ".AcccAAcc.",
+            "CCBCCBBCBB",
+            "fDDDfffDff",
+            "ffkfDDfEff",
+            "fDfDDDffDf",
+            ".ffEffEfD.",
+            "..ffkkfD..",
+            "..jFFjjj..",
+            ".GbGGbbbb."
+          ],
+          "ink": {
+            "c": "1C7ED6",
+            "C": "1864AB",
+            "f": "FFC9A3",
+            "k": "212529",
+            "j": "E03131",
+            "b": "7F5539"
+          },
+          "backdrop": {
+            "A": "1C7ED6",
+            "B": "1864AB",
+            "D": "FFC9A3",
+            "E": "212529",
+            "F": "E03131",
+            "G": "7F5539"
+          }
+        },
+        "15": {
+          "name": "Jupiter",
+          "caption": "Jupiter and four of its moons, first spotted by Galileo on this day in 1610.",
+          "art": [
+            "ANNNNooooBNNNNA",
+            "NNNCwCwwCwwwNNN",
+            "NNCwwCwwwwwCCNN",
+            "NDDDDttttDDDDtN",
+            "NDttttDtttttttN",
+            "wCCwwwCCCCwwwww",
+            "ooBoBooooBooooo",
+            "oBooooBooBooBoB",
+            "wwwCwwCCCwwwwww",
+            "CwwCCwwwCrEECww",
+            "NDDDDDtttrrrttN",
+            "NDDtttttDtttDDN",
+            "NNwwCwwwCCwwwNN",
+            "NNNoBBBoBBoBNAN",
+            "NANNNooooBNNNNN"
+          ],
+          "ink": {
+            "o": "C77D4F",
+            "w": "F3D9B1",
+            "t": "A65A32",
+            "r": "E03131"
+          },
+          "backdrop": {
+            "A": "F1F3F5",
+            "B": "C77D4F",
+            "C": "F3D9B1",
+            "D": "A65A32",
+            "E": "E03131",
+            "N": "1B1B3A"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "theme": "Elvis Presley's birthday (1935); Bubble Bath Day",
+      "puzzles": {
+        "10": {
+          "name": "Bubble Bath",
+          "caption": "A bubbly bath with a rubber duck along for the soak.",
+          "art": [
+            "..yy....A.",
+            ".oyy..uu..",
+            "..yByBuuu.",
+            "UuyByuCACu",
+            "DDDDTTTDTT",
+            "EEtttEtttt",
+            "EtEEEEEEEt",
+            ".tEEEEEEE.",
+            "..tttttt..",
+            ".gg....FF."
+          ],
+          "ink": {
+            "y": "FFD43B",
+            "o": "FF922B",
+            "u": "A5D8FF",
+            "U": "D0EBFF",
+            "t": "F783AC",
+            "T": "D6336C",
+            "g": "FAB005"
+          },
+          "backdrop": {
+            "A": "D0EBFF",
+            "B": "FFD43B",
+            "C": "A5D8FF",
+            "D": "D6336C",
+            "E": "F783AC",
+            "F": "FAB005"
+          }
+        },
+        "15": {
+          "name": "Jukebox",
+          "caption": "A glowing jukebox, ready to play some Elvis on the King's birthday.",
+          "art": [
+            "....ooAoooA....",
+            "..AoByyByBBoo..",
+            ".AoyrrCrrCCyoo.",
+            ".oyrCrkkkCCrBo.",
+            "ooyCrkkDkDrrBAo",
+            "oBrCrkkEDkrrCyo",
+            "oyrCCkDDDDrCCyA",
+            "oBrCCrDkkCCCCBo",
+            "oBFFbbFFFbFFFyo",
+            "ABbwbwbwFwbwFyo",
+            "ABFFbFbbbbbbFyo",
+            "oygrGrgrgrgrgBo",
+            "oBGrgrgrGCGrGyo",
+            "nyGrgrgrGrGrgyH",
+            "HnnnnnnnHnnnnHH"
+          ],
+          "ink": {
+            "o": "F76707",
+            "y": "FFD43B",
+            "r": "C92A2A",
+            "w": "F8F9FA",
+            "k": "212529",
+            "b": "1C7ED6",
+            "g": "ADB5BD",
+            "n": "7F4F24"
+          },
+          "backdrop": {
+            "A": "F76707",
+            "B": "FFD43B",
+            "C": "C92A2A",
+            "D": "212529",
+            "E": "F8F9FA",
+            "F": "1C7ED6",
+            "G": "ADB5BD",
+            "H": "7F4F24"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-09",
+      "theme": "20 years since the first iPhone was shown (2007); Static Electricity Day",
+      "puzzles": {
+        "10": {
+          "name": "Balloon",
+          "caption": "A red balloon. Rub it on your hair for Static Electricity Day!",
+          "art": [
+            "..Arrrrr..",
+            ".rrrrAAAA.",
+            "ArhBrAAAAA",
+            "rrhrAAAAAC",
+            "rrhrAAAArC",
+            "AArAAAArDD",
+            ".ArAArrDC.",
+            "..rrADDD..",
+            "....DD....",
+            "...sss...."
+          ],
+          "ink": {
+            "r": "E03131",
+            "h": "FFA8A8",
+            "D": "A61E1E",
+            "s": "868E96"
+          },
+          "backdrop": {
+            "A": "E03131",
+            "B": "FFA8A8",
+            "C": "A61E1E"
+          }
+        },
+        "15": {
+          "name": "Smartphone",
+          "caption": "A touchscreen phone full of apps. The first iPhone was shown 20 years ago today.",
+          "art": [
+            ".AkkkAAAkkAkAk.",
+            "kAkkkkBBwkkkAkk",
+            "kksssCsssCsCskk",
+            "kkDDsbbCooCrEAA",
+            "AAggCFbsoGsrEAA",
+            "kkCsssCCsCCsCkA",
+            "kkHHsvvCDDsbbkA",
+            "kkHHsvvsggCbbkA",
+            "kkCCCCsCCsCsCAA",
+            "kkrECooCyysvvAk",
+            "AkEEsoosyysvvkk",
+            "AAsCsCCsssCsskk",
+            "AkkkAAkkAAAkAAk",
+            "AAAAkAwwBkkAkAk",
+            ".AkkkAkkAkkAkA."
+          ],
+          "ink": {
+            "k": "212529",
+            "s": "DEE2E6",
+            "g": "51CF66",
+            "b": "339AF0",
+            "o": "FF922B",
+            "r": "F03E3E",
+            "y": "FFD43B",
+            "v": "9775FA",
+            "w": "868E96"
+          },
+          "backdrop": {
+            "A": "212529",
+            "B": "868E96",
+            "C": "DEE2E6",
+            "D": "51CF66",
+            "E": "F03E3E",
+            "F": "339AF0",
+            "G": "FF922B",
+            "H": "FFD43B"
+          }
+        }
+      }
+    },
+    {
       "date": "2027-02-02",
       "theme": "Groundhog Day",
       "puzzles": {
