@@ -3673,24 +3673,29 @@
           "name": "Metronome",
           "caption": "A metronome, ticking off the time.",
           "art": [
-            "....tt....",
-            "....tt....",
-            "...ttAA...",
-            "...tBtt...",
-            "..ttBtAA..",
-            "..ttptAA..",
-            ".ttptAAAt.",
-            ".tAttAAAt.",
-            "tAAAAtAAAt",
-            "ttAAAttttt"
+            "....mm...A",
+            "...BccBCC.",
+            "...mcDBCC.",
+            "...mDcaB..",
+            "..mcDaDDB.",
+            "..mccaDDB.",
+            ".mccaDDDm.",
+            ".mDcaDDDm.",
+            "NEEEENEEEN",
+            "NNEEENNNNN"
           ],
           "ink": {
-            "t": "8D5524",
-            "p": "FCC419"
+            "m": "8D5524",
+            "c": "F3D9A8",
+            "a": "868E96",
+            "N": "5C3A1E"
           },
           "backdrop": {
-            "A": "8D5524",
-            "B": "FCC419"
+            "A": "868E96",
+            "B": "8D5524",
+            "C": "FAB005",
+            "D": "F3D9A8",
+            "E": "5C3A1E"
           }
         },
         "15": {
@@ -3733,28 +3738,33 @@
           "name": "Breakfast",
           "caption": "A frying pan with an egg sunny-side up and bacon.",
           "art": [
-            ".ppDpDp...",
-            "pwwAwAwD..",
-            "pAwLLAAp..",
-            "pwALBwwp..",
-            "pwAAwwwppp",
-            "pbCCCbCp..",
-            "DAwwAAwp..",
-            ".pppppD...",
+            ".aaAaAa...",
+            "akwBkCfA..",
+            "aBwwwCDa..",
+            "awEyBhfa..",
+            "awEEwhfnnn",
+            "awBBFhDa..",
+            "AFwkFCfa..",
+            ".aaaaaA...",
             "..........",
             ".........."
           ],
           "ink": {
-            "p": "343A40",
+            "a": "868E96",
+            "k": "212529",
             "w": "F8F9FA",
-            "b": "C2410C",
-            "L": "FCC419"
+            "f": "F4A6A6",
+            "y": "FFD43B",
+            "h": "C92A2A",
+            "n": "7F4F24"
           },
           "backdrop": {
-            "A": "F8F9FA",
-            "B": "FCC419",
-            "C": "C2410C",
-            "D": "343A40"
+            "A": "868E96",
+            "B": "F8F9FA",
+            "C": "C92A2A",
+            "D": "F4A6A6",
+            "E": "FFD43B",
+            "F": "212529"
           }
         },
         "15": {
@@ -3762,24 +3772,24 @@
           "caption": "A strip of crispy bacon.",
           "art": [
             "...............",
-            "..........rprp.",
-            ".........rprpr.",
-            ".......rprprpr.",
-            "......rprprpr..",
-            ".....rprprpr...",
-            ".....rprprpr...",
-            "....rArprpr....",
-            "...rprprpr.....",
-            ".rprprpr.......",
-            ".prprpr........",
-            ".rprpr.........",
-            ".rprpr.........",
-            ".prpr..........",
+            "..........hhhf.",
+            ".........hfhhh.",
+            ".......hhfhhff.",
+            "......hhhfhfh..",
+            ".....hhhhfhh...",
+            ".....hhhfhhh...",
+            "....hAhhhhf....",
+            "...hfhhfff.....",
+            ".hhhfhfh.......",
+            ".hhhfhh........",
+            ".hhfhh.........",
+            ".hhhhf.........",
+            ".hfff..........",
             "..............."
           ],
           "ink": {
-            "r": "C92A2A",
-            "p": "F4A6A6"
+            "h": "C92A2A",
+            "f": "F4A6A6"
           },
           "backdrop": {
             "A": "F4A6A6"
@@ -3795,57 +3805,66 @@
           "name": "Champagne",
           "caption": "A glass of bubbly, fizzing over the top.",
           "art": [
-            "....A.A...",
-            "...y......",
-            "..wwwDww..",
-            "..DAyyyD..",
-            "..wyAAyw..",
-            "..wyAAAw..",
-            "...wyyw...",
-            "....ww....",
-            "....wD....",
-            "..DDDwwD.."
+            "AABAAAAABA",
+            "AAAyABAAAA",
+            "AAwwwCwwAA",
+            "AACByyyCAA",
+            "AAwYDBYwAA",
+            "AAwYBDDwAA",
+            "AAAwYYwAAA",
+            "AAAAwwAAAA",
+            "AAAAwCAAAA",
+            "AACCCwwCAA"
           ],
           "ink": {
-            "w": "DEE2E6",
-            "y": "F4D35E"
+            "y": "FFD43B",
+            "w": "F8F9FA",
+            "Y": "FAB005"
           },
           "backdrop": {
-            "A": "F4D35E",
-            "D": "DEE2E6"
+            "A": "1B2A5C",
+            "B": "FFD43B",
+            "C": "F8F9FA",
+            "D": "FAB005"
           }
         },
         "15": {
           "name": "New Year Digits",
           "caption": "Ring in the new year with a sparkly countdown to 2027!",
           "art": [
-            "...............",
-            "...............",
-            "...............",
-            "Rrr.ooo.rrR.Bbb",
-            "..r.o.o.r.r...b",
-            "..r.o.o.R.r...b",
-            "rrr.o.o.rrr..b.",
-            "r...o.o.r.r..b.",
-            "r...o.o.r.r..b.",
-            "rrr.ooo.rrr.B..",
-            "...............",
-            "..V.....g...v..",
-            "...............",
-            "...............",
-            "..............."
+            "AAABAAAAAAACAAA",
+            "ABAAABAAACAAACA",
+            "AAABAAAAAAACAAA",
+            "DrrAoooAddEAFbb",
+            "AArAoAoAzAdAAAb",
+            "AArAoAoAAAdAAAb",
+            "rrrAoAoAdddAAbA",
+            "rAAAoAoAdAzAAbA",
+            "rAAAoAoAdAzAAbA",
+            "rrrAoooAdddAAFA",
+            "AAAAAAAAAAAAAAA",
+            "AAGAABAAgAAAjAA",
+            "BAAAAAAAAABAAAB",
+            "AAAFAACAAAAADAA",
+            "AAAAAAAAAAAAAAA"
           ],
           "ink": {
-            "r": "E63946",
-            "o": "F59F00",
+            "r": "E03131",
+            "o": "FF922B",
+            "d": "51CF66",
             "b": "339AF0",
-            "g": "51CF66",
-            "v": "BE4BDB"
+            "z": "1B2A5C",
+            "g": "40A85A",
+            "j": "BE4BDB"
           },
           "backdrop": {
-            "R": "E63946",
-            "B": "339AF0",
-            "V": "BE4BDB"
+            "A": "1B2A5C",
+            "B": "FFD43B",
+            "C": "F783AC",
+            "D": "E03131",
+            "E": "51CF66",
+            "F": "339AF0",
+            "G": "BE4BDB"
           }
         }
       }
@@ -3858,25 +3877,30 @@
           "name": "Midnight",
           "caption": "A clock with both hands pointing straight up: midnight.",
           "art": [
-            "...rrrB...",
-            ".BrwAwwBB.",
-            ".rwAwkwwr.",
-            "BwAAwkwAwr",
-            "rwAAwkwAwB",
-            "rwAAAwAAAr",
-            "BwAAAwAAwr",
-            ".rwAAAAwB.",
-            ".rBwwwwrr.",
-            "...rBrr..."
+            "...BBBA...",
+            ".ABwCawAA.",
+            ".BwDkEwwB.",
+            "AwDDkEwDwB",
+            "BaDDkEwDaA",
+            "BaDDFrDDCB",
+            "AwDDDwDDwB",
+            ".BwDDDDwA.",
+            ".BAwaawBB.",
+            "...BABB..."
           ],
           "ink": {
-            "r": "343A40",
-            "w": "F8F9FA"
+            "B": "1864AB",
+            "w": "F8F9FA",
+            "a": "868E96",
+            "k": "212529",
+            "r": "E03131"
           },
           "backdrop": {
-            "k": "212529",
-            "A": "F8F9FA",
-            "B": "343A40"
+            "A": "1864AB",
+            "C": "868E96",
+            "D": "F8F9FA",
+            "E": "212529",
+            "F": "E03131"
           }
         },
         "15": {
@@ -3918,28 +3942,29 @@
           "name": "Cocoa Mug",
           "caption": "A cozy mug of hot cocoa topped with a fluffy marshmallow.",
           "art": [
-            "...s..S...",
-            "..S..s....",
-            "..wwwW....",
-            ".rrrrrrRr.",
-            "RNnnnnnnnr",
-            "RnnnnnnnnR",
-            "rnnnnnnnnR",
-            "RnnNNnnnnR",
-            ".rnNNNnnr.",
-            "..rrrrrr.."
+            "AAAwAABAAA",
+            "AABAAwAAAA",
+            "AAwwwAAAAA",
+            "CnwwwnRAuA",
+            "DDrrrrrrru",
+            "DrrrrrruuD",
+            "rwrwrwruuD",
+            "DrrDDrrrrA",
+            "DrrDDDruuA",
+            "ACRRRRuuAA"
           ],
           "ink": {
-            "s": "ADB5BD",
-            "w": "FFFFFF",
-            "r": "D62828",
-            "n": "5E2F1A"
+            "w": "F8F9FA",
+            "n": "7F4F24",
+            "R": "A61E1E",
+            "u": "4F74B3",
+            "r": "E03131"
           },
           "backdrop": {
-            "S": "ADB5BD",
-            "W": "FFFFFF",
-            "R": "D62828",
-            "N": "5E2F1A"
+            "A": "4F74B3",
+            "B": "F8F9FA",
+            "C": "A61E1E",
+            "D": "E03131"
           }
         },
         "15": {
@@ -4489,6 +4514,1600 @@
             "F": "339AF0",
             "G": "FF922B",
             "H": "FFD43B"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-10",
+      "theme": "Houseplant Appreciation Day; London's Underground opens (1863)",
+      "puzzles": {
+        "10": {
+          "name": "Bonsai",
+          "caption": "A tiny tree with big presence, for Houseplant Appreciation Day.",
+          "art": [
+            "...AgCg...",
+            ".AAAGgggg.",
+            ".AGgggGAG.",
+            "..Gn.CGgg.",
+            "ggg.D..AgG",
+            "AGGnD.nGC.",
+            ".C..nnD...",
+            "...Dnn....",
+            "BBBBBBBEEE",
+            ".bbbFFbFF."
+          ],
+          "ink": {
+            "B": "1864AB",
+            "G": "2B6B34",
+            "b": "339AF0",
+            "g": "40A85A",
+            "n": "7F4F24"
+          },
+          "backdrop": {
+            "A": "40A85A",
+            "C": "2B6B34",
+            "D": "7F4F24",
+            "E": "1864AB",
+            "F": "339AF0"
+          }
+        },
+        "15": {
+          "name": "Subway Train",
+          "caption": "Mind the gap. London opened the world's first underground railway on this day in 1863.",
+          "art": [
+            ".nnAAAAnnnnnnA.",
+            "nnZZZZZZZZZZZnn",
+            "nZZrrrrrrrrrZZn",
+            "nZBBrZZZZZrBBZn",
+            "nZBrrZCyyZrrrZn",
+            "nZrBBBBrrrBrBZn",
+            "nZrDDsrBBDDsrZn",
+            "nZBsDsrRrDDDrZn",
+            "AZrssDrRrsssBZn",
+            "AZBrrrrEBBrrBZn",
+            "nZwwFwwwFwFwwZA",
+            "nZrGerBrrreGrZA",
+            "nZreGrRRRreeBZA",
+            "nZZREERERRERZZA",
+            "nZHZZZHZHZZZHZA"
+          ],
+          "ink": {
+            "R": "A61E1E",
+            "e": "FFF3BF",
+            "n": "7F4F24",
+            "r": "E03131",
+            "s": "A5D8FF",
+            "w": "F8F9FA",
+            "y": "FFD43B"
+          },
+          "backdrop": {
+            "A": "7F4F24",
+            "B": "E03131",
+            "C": "FFD43B",
+            "D": "A5D8FF",
+            "E": "A61E1E",
+            "F": "F8F9FA",
+            "G": "FFF3BF",
+            "H": "868E96",
+            "Z": "212529"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-11",
+      "theme": "National Milk Day; Earhart's Hawaii to California solo (1935)",
+      "puzzles": {
+        "10": {
+          "name": "Milk Bottle",
+          "caption": "A cold bottle of milk and a glass to go with it, for National Milk Day.",
+          "art": [
+            "ArrrAAAAAA",
+            "AwwCAAAAAA",
+            "ADwlAAAAAA",
+            "wDDDlAAAAA",
+            "wwwwlAsAAs",
+            "DbEblAsDws",
+            "wEEbCAswDF",
+            "wDDDlAFDws",
+            "DwwwlAFwws",
+            "nnGGGnnGnn"
+          ],
+          "ink": {
+            "r": "E03131",
+            "w": "F8F9FA",
+            "l": "DEE2E6",
+            "s": "A5D8FF",
+            "b": "339AF0",
+            "n": "7F4F24"
+          },
+          "backdrop": {
+            "A": "1864AB",
+            "C": "DEE2E6",
+            "D": "F8F9FA",
+            "E": "339AF0",
+            "F": "A5D8FF",
+            "G": "7F4F24"
+          }
+        },
+        "15": {
+          "name": "Propeller Plane",
+          "caption": "A red propeller plane. Amelia Earhart left Hawaii on her solo flight to California on this day in 1935.",
+          "art": [
+            "ZZZwwZZZZAwwZZZ",
+            "ZZwwwwZZwwwwwZZ",
+            "ZZZZZZZZZZZZZrr",
+            "kZZZZZZZZZZZZrC",
+            "kDyyyyyyyyyZrrr",
+            "kYYEEYEEEYYZrCC",
+            "FZZrBBrGBCrrCCr",
+            "HrrrGGrBBrCCCrr",
+            "HCCCrrCrrCrCrrr",
+            "HrrrrCCrCryyDyy",
+            "FRRRIRRRRRRIZZZ",
+            "FZZZZKZZZZZZZZZ",
+            "FZZZJkKZZAwwZZZ",
+            "ZwwwkakwwAwwwZZ",
+            "AwwwwkAAwwAwAww"
+          ],
+          "ink": {
+            "B": "1864AB",
+            "K": "495057",
+            "R": "A61E1E",
+            "Y": "FAB005",
+            "a": "868E96",
+            "k": "212529",
+            "r": "E03131",
+            "w": "F8F9FA",
+            "y": "FFD43B"
+          },
+          "backdrop": {
+            "A": "F8F9FA",
+            "C": "E03131",
+            "D": "FFD43B",
+            "E": "FAB005",
+            "F": "212529",
+            "G": "1864AB",
+            "H": "868E96",
+            "I": "A61E1E",
+            "J": "495057",
+            "Z": "A5D8FF"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-12",
+      "theme": "National Hot Tea Day",
+      "puzzles": {
+        "10": {
+          "name": "Kettle",
+          "caption": "The kettle's on. Happy National Hot Tea Day!",
+          "art": [
+            "...AAaaa..",
+            "..A.....a.",
+            "..A.aaa.a.",
+            "B..rrrrr..",
+            "rr.rCBBBrr",
+            ".BrPrBBBBr",
+            ".BPrBBBBBr",
+            "..rBBBBBBr",
+            "..RBrrBrrR",
+            "..aaaAaaaa"
+          ],
+          "ink": {
+            "a": "868E96",
+            "r": "E03131",
+            "P": "FFC9DE",
+            "R": "A61E1E"
+          },
+          "backdrop": {
+            "A": "868E96",
+            "B": "E03131",
+            "C": "FFC9DE"
+          }
+        },
+        "15": {
+          "name": "Lemon Slice",
+          "caption": "A bright slice of lemon, ready for a cup of hot tea.",
+          "art": [
+            ".....AYYYA.....",
+            "...YYYeeeAYY...",
+            "..AAeByeCeeYY..",
+            ".AAeyyyeyyyeAY.",
+            ".YBCeCyByyByeY.",
+            "AYeyCeyeyeyyeYY",
+            "YeCCyyBBeyCyCBY",
+            "ABeeeBBBeeeeeeY",
+            "ABCyyyeBByyyyeY",
+            "YYeCCeCeCeCyeAY",
+            ".YeyeCCeCyeyBY.",
+            ".AYeyCyeCyyBYY.",
+            "..AABeyeCBeYY..",
+            "...AAYBBeAYY...",
+            ".....YYAYA....."
+          ],
+          "ink": {
+            "Y": "FAB005",
+            "e": "FFF3BF",
+            "y": "FFD43B"
+          },
+          "backdrop": {
+            "A": "FAB005",
+            "B": "FFF3BF",
+            "C": "FFD43B"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-13",
+      "theme": "National Peach Melba Day; opera broadcast tests (1910)",
+      "puzzles": {
+        "10": {
+          "name": "Peach",
+          "caption": "A ripe peach. Add ice cream and raspberry sauce for Peach Melba Day.",
+          "art": [
+            "....A.Bgg.",
+            "....AgBg..",
+            ".CooOooC..",
+            "oeooOCCCCo",
+            "oDoCCOoCCo",
+            "oCCCCCOoCo",
+            "ooCCCoOoCp",
+            ".CCCCoOoop",
+            "..ooCCOpp.",
+            "...oopEp.."
+          ],
+          "ink": {
+            "O": "E8590C",
+            "e": "FFF3BF",
+            "g": "40A85A",
+            "o": "FF922B",
+            "p": "F783AC"
+          },
+          "backdrop": {
+            "A": "7F4F24",
+            "B": "40A85A",
+            "C": "FF922B",
+            "D": "FFF3BF",
+            "E": "F783AC"
+          }
+        },
+        "15": {
+          "name": "Vintage Radio",
+          "caption": "An old wooden radio, warming up for tonight's program.",
+          "art": [
+            "....Annnnnn....",
+            "..AAtttttBBnn..",
+            ".AttCDNTCDNtBA.",
+            ".ntNTDNDNTTCtn.",
+            "ABTNTTNTCDTNTBA",
+            "ntTCDTNDCDTNDBA",
+            "AtTNTTNDNTTCDBn",
+            "ntCNCNCCNNCCCtn",
+            "nttttBtttBBBttn",
+            "ntBEyyyFyyyyBBA",
+            "AttEGEkrkykyttn",
+            "nBBtBttBBBttttn",
+            "nBkktBGkkBtkGBA",
+            "ntGktBGkkBBGktA",
+            "nAAAnnAnAAnnnAA"
+          ],
+          "ink": {
+            "N": "5C3A1E",
+            "T": "E9B872",
+            "k": "212529",
+            "n": "7F4F24",
+            "r": "E03131",
+            "t": "C68642",
+            "y": "FFD43B"
+          },
+          "backdrop": {
+            "A": "7F4F24",
+            "B": "C68642",
+            "C": "5C3A1E",
+            "D": "E9B872",
+            "E": "FFD43B",
+            "F": "E03131",
+            "G": "212529"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-14",
+      "theme": "Dress Up Your Pet Day",
+      "puzzles": {
+        "10": {
+          "name": "Paw",
+          "caption": "One soft paw print, toe beans and all.",
+          "art": [
+            "..AA..pp..",
+            "..pp..pp..",
+            "p.pp..pp.p",
+            "pp......pp",
+            "pp.pppA.pp",
+            "p.ppAApp.p",
+            ".pAAAAAAp.",
+            ".pAAAAApp.",
+            ".pAApppAA.",
+            "..pp..pp.."
+          ],
+          "ink": {
+            "p": "F783AC"
+          },
+          "backdrop": {
+            "A": "F783AC"
+          }
+        },
+        "15": {
+          "name": "Dapper Dog",
+          "caption": "A very good boy in his best bow tie, for Dress Up Your Pet Day.",
+          "art": [
+            "ZZZZtAABAttZZZZ",
+            "ZZCCttBBwttnCZZ",
+            "ZCCnAtBBwttCnnZ",
+            "CCntAttwAtAAnnC",
+            "nnntkktwAkkAnnC",
+            "nCCAkwtwADwAnnn",
+            "CCnttAtBAtttCCn",
+            "nCCtAwwwBwAtCCC",
+            "nCntwwDkkwwtnCC",
+            "ZnnZwwkDkwBZnnZ",
+            "ZZZZBBBDwwwZZZZ",
+            "ZZZZZBkpkwZZZZZ",
+            "ZrrrZZBpwZZErrZ",
+            "ZERrrrrRrrrrRrZ",
+            "ZrrrZZEFrZZrrrZ"
+          ],
+          "ink": {
+            "R": "A61E1E",
+            "k": "212529",
+            "n": "7F4F24",
+            "p": "F783AC",
+            "r": "E03131",
+            "t": "C68642",
+            "w": "F8F9FA"
+          },
+          "backdrop": {
+            "A": "C68642",
+            "B": "F8F9FA",
+            "C": "7F4F24",
+            "D": "212529",
+            "E": "E03131",
+            "F": "A61E1E",
+            "Z": "D0EBFF"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-15",
+      "theme": "National Bagel Day; National Hat Day",
+      "puzzles": {
+        "10": {
+          "name": "Bagel",
+          "caption": "An everything bagel. Cream cheese is up to you.",
+          "art": [
+            "..tttAtt..",
+            ".tBeTTkBA.",
+            "tTCTBDTBTt",
+            "tTBEnnnBeA",
+            "teTE..nBTt",
+            "ABTE..nTCt",
+            "tkTBBBTBBt",
+            "tBBeTTCTeE",
+            ".tTBkTBTn.",
+            "..nnnEEn.."
+          ],
+          "ink": {
+            "t": "C68642",
+            "e": "FFF3BF",
+            "T": "E9B872",
+            "k": "212529",
+            "n": "7F4F24"
+          },
+          "backdrop": {
+            "A": "C68642",
+            "B": "E9B872",
+            "C": "212529",
+            "D": "FFF3BF",
+            "E": "7F4F24"
+          }
+        },
+        "15": {
+          "name": "Magic Hat",
+          "caption": "A rabbit, right on cue, for National Hat Day.",
+          "art": [
+            "ZZZAwZZZZZwwZZZ",
+            "BZZwpwZZZwCwZZZ",
+            "ZZZwCwZZZwpwZZB",
+            "ZZZACwZZZwCwZZZ",
+            "ZZZZwCAwApAZZZZ",
+            "ZBZZwwAwAwwZZZZ",
+            "ZZZZwkwAADwZZBZ",
+            "ZZZZAAApAwAZZZZ",
+            "ZZZZZAwwwwZZZZZ",
+            "kkkkkkkkkDkkkkk",
+            "ZZkkkDkDkkkDDZZ",
+            "ZZrrrrrEErrrEZZ",
+            "ZZDKkkkkkDkkkZZ",
+            "ZZkKkDDkDDDDkZZ",
+            "ZZZkDkkkkkDDZZZ"
+          ],
+          "ink": {
+            "K": "495057",
+            "k": "212529",
+            "p": "F783AC",
+            "r": "E03131",
+            "w": "F8F9FA"
+          },
+          "backdrop": {
+            "A": "F8F9FA",
+            "B": "FFD43B",
+            "C": "F783AC",
+            "D": "212529",
+            "E": "E03131",
+            "Z": "9775FA"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-16",
+      "theme": "International Hot and Spicy Food Day",
+      "puzzles": {
+        "10": {
+          "name": "Chili Pepper",
+          "caption": "A red chili pepper. Handle with care on Hot and Spicy Food Day.",
+          "art": [
+            ".......gg.",
+            ".......g..",
+            ".....ggggg",
+            "....rrgrrr",
+            "....rArBBr",
+            "...BBwrBBr",
+            "...BwrBBB.",
+            "r.rBrrBB..",
+            "rrrBBrB...",
+            ".Brrr....."
+          ],
+          "ink": {
+            "g": "40A85A",
+            "r": "E03131",
+            "w": "F8F9FA"
+          },
+          "backdrop": {
+            "A": "F8F9FA",
+            "B": "E03131"
+          }
+        },
+        "15": {
+          "name": "Taco",
+          "caption": "A crunchy taco, loaded right to the edges.",
+          "art": [
+            "....gArgggr....",
+            "..grrAABgACCg..",
+            ".gBngAgnnggBng.",
+            "gnnDByyyyyynDrA",
+            "CADByyBBByBBnAg",
+            "ADByYyByByEyyDg",
+            "nByyyByYyByBBBD",
+            "yBBYBBBBBByyYyy",
+            "yByBByBBByYByBy",
+            "yYyByYBByByBBEy",
+            "ByyBByyBYyyyyyy",
+            "YYEYEEYYYEYYYYE",
+            "bbbbbFFFFbFbbbb",
+            ".GwwGwwwwwwwGw.",
+            "...bbbFFFFFb..."
+          ],
+          "ink": {
+            "Y": "FAB005",
+            "b": "339AF0",
+            "g": "40A85A",
+            "n": "7F4F24",
+            "r": "E03131",
+            "w": "F8F9FA",
+            "y": "FFD43B"
+          },
+          "backdrop": {
+            "A": "40A85A",
+            "B": "FFD43B",
+            "C": "E03131",
+            "D": "7F4F24",
+            "E": "FAB005",
+            "F": "339AF0",
+            "G": "F8F9FA"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-17",
+      "theme": "Benjamin Franklin's birthday (1706); first crossing of the Antarctic Circle (1773)",
+      "puzzles": {
+        "10": {
+          "name": "Mailbox",
+          "caption": "A mailbox with its flag up. Birthday boy Ben Franklin was America's first postmaster general.",
+          "art": [
+            "......ACrr",
+            "......arrC",
+            ".DbBBBAEB.",
+            "DDDbEEaBEB",
+            "bbbDBEEEEB",
+            "byyDBEEEEB",
+            "DbbDBBBBEB",
+            "....nF....",
+            "....nn....",
+            "HHHInFGggg"
+          ],
+          "ink": {
+            "r": "E03131",
+            "a": "868E96",
+            "b": "339AF0",
+            "B": "1864AB",
+            "y": "FFD43B",
+            "n": "7F4F24",
+            "G": "2B6B34",
+            "g": "40A85A"
+          },
+          "backdrop": {
+            "A": "868E96",
+            "C": "E03131",
+            "D": "339AF0",
+            "E": "1864AB",
+            "F": "7F4F24",
+            "H": "40A85A",
+            "I": "2B6B34"
+          }
+        },
+        "15": {
+          "name": "Iceberg",
+          "caption": "Most of an iceberg hides below the water. Captain Cook's crew first crossed the Antarctic Circle on this day in 1773.",
+          "art": [
+            "ZZZZZZwZZZZZZZZ",
+            "ZZZZZwwAZZZZZZZ",
+            "ZZZZwAAAwZZZZZZ",
+            "ZZwwwwwwllZZCCZ",
+            "ZwwAwAAAlDlZyCZ",
+            "wwAwAwwwAllDlZZ",
+            "BBBBEBEBBEEBBEB",
+            "ExFxxxFFxxxxxxB",
+            "xxxGxFFFFFxFFFF",
+            "ExFxxxFFFzzxFxE",
+            "EExFxzzxFxxFBBB",
+            "BBBFFxFxFzxxBEB",
+            "BEEEFFFxxxFBBEB",
+            "BEEEExxzxBBBEEB",
+            "BEBBBExxEEEBBBE"
+          ],
+          "ink": {
+            "B": "1864AB",
+            "l": "DEE2E6",
+            "w": "F8F9FA",
+            "x": "74C0FC",
+            "y": "FFD43B",
+            "z": "BDE3FF"
+          },
+          "backdrop": {
+            "A": "F8F9FA",
+            "C": "FFD43B",
+            "D": "DEE2E6",
+            "E": "1864AB",
+            "F": "74C0FC",
+            "G": "BDE3FF",
+            "Z": "A5D8FF"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-18",
+      "theme": "Martin Luther King Jr. Day",
+      "puzzles": {
+        "10": {
+          "name": "Dove",
+          "caption": "A dove carrying an olive branch, for Martin Luther King Jr. Day.",
+          "art": [
+            "AAAAAAwwBA",
+            "AAAAAwwwAA",
+            "AAAAwBwAAA",
+            "AwwAlwwAAw",
+            "BkwwlwBwww",
+            "owBBwBBBBl",
+            "gCBBBBBwlA",
+            "AgABwwwlAA",
+            "ggAAlllAAA",
+            "gAAAAAAAAA"
+          ],
+          "ink": {
+            "w": "F8F9FA",
+            "l": "DEE2E6",
+            "k": "212529",
+            "o": "FF922B",
+            "g": "40A85A"
+          },
+          "backdrop": {
+            "A": "339AF0",
+            "B": "F8F9FA",
+            "C": "40A85A"
+          }
+        },
+        "15": {
+          "name": "Washington Monument",
+          "caption": "The Washington Monument, where the 1963 March on Washington began.",
+          "art": [
+            "ZZZZZZZaZZZZZZZ",
+            "ZZZZZZAwCZZZZZZ",
+            "ZZZZZZAwaZZZZZZ",
+            "ZZZZZZwwaZZZZZZ",
+            "ZZZZZZAwaZZZZZZ",
+            "ZZZZZZAAaZZZZZZ",
+            "ZZZZZZAwaZZZZZZ",
+            "ZGDZZZwwCZZZGGZ",
+            "DGDGGZwAaZDGDDD",
+            "DGGGGGwwaGGGGGD",
+            "ggEgEgBFFEgEEEg",
+            "gEEEgBwAaBgEEgg",
+            "gEEgBBwwCBFgEEg",
+            "gEEFFFwACBBBgEE",
+            "EgBBBFBaBBFFFgg"
+          ],
+          "ink": {
+            "B": "1864AB",
+            "G": "2B6B34",
+            "a": "868E96",
+            "g": "40A85A",
+            "w": "F8F9FA"
+          },
+          "backdrop": {
+            "A": "F8F9FA",
+            "C": "868E96",
+            "D": "2B6B34",
+            "E": "40A85A",
+            "F": "1864AB",
+            "Z": "A5D8FF"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-19",
+      "theme": "National Popcorn Day; Edgar Allan Poe's birthday (1809)",
+      "puzzles": {
+        "10": {
+          "name": "Popcorn",
+          "caption": "A striped tub of buttery popcorn. The movie is optional.",
+          "art": [
+            "...Ae.ee..",
+            ".eeBeAeye.",
+            "AyeeeyAeAA",
+            "eeAyAeeBAA",
+            "rrwCrDwCDD",
+            "rDCwrrCCrr",
+            ".rwwrrCwr.",
+            ".rwCrDCwr.",
+            ".DCwDrwwr.",
+            "..wwDrwC.."
+          ],
+          "ink": {
+            "e": "FFF3BF",
+            "r": "E03131",
+            "w": "F8F9FA",
+            "y": "FFD43B"
+          },
+          "backdrop": {
+            "A": "FFF3BF",
+            "B": "FFD43B",
+            "C": "F8F9FA",
+            "D": "E03131"
+          }
+        },
+        "15": {
+          "name": "Raven",
+          "caption": "A raven by moonlight, for Edgar Allan Poe's birthday. Nevermore!",
+          "art": [
+            "ZZZAkAAZZZZZZZZ",
+            "ZZAAkAAkZBeeZZZ",
+            "aakkykAkkeBBeZZ",
+            "aaakkkAAAeBeeZZ",
+            "ZZZkAAkkAAeeZZZ",
+            "ZZZkkkAKAAkkZZZ",
+            "ZZZkAAAKKkAAkZZ",
+            "ZZZZkkAAKKAAkAZ",
+            "ZZZZkkAAAKKkAAA",
+            "ZZZZZkAkAAAKkAA",
+            "ZZZZZZkkkkkAAAk",
+            "ZZZZZZZaZaZAAAk",
+            "nnnnnnnCCnCnAkk",
+            "ZZnnZZZnnCnnnnk",
+            "ZCZZZZZZZZZCnZZ"
+          ],
+          "ink": {
+            "K": "495057",
+            "a": "868E96",
+            "e": "FFF3BF",
+            "k": "212529",
+            "n": "7F4F24",
+            "y": "FFD43B"
+          },
+          "backdrop": {
+            "A": "212529",
+            "B": "FFF3BF",
+            "C": "7F4F24",
+            "Z": "9775FA"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-20",
+      "theme": "National Cheese Lovers Day; basketball season",
+      "puzzles": {
+        "10": {
+          "name": "Cheese",
+          "caption": "A wedge of Swiss, holes included, for Cheese Lovers Day.",
+          "art": [
+            ".......ee.",
+            ".....AAAAe",
+            "...AAAAAAe",
+            ".AeeAeeeAe",
+            "YYYYYBBBYY",
+            "CCCCyyyOOC",
+            "yODyCCyOOy",
+            "yOOyCyCCCC",
+            "yyCCyOOCCC",
+            "yDyyyCyyCD"
+          ],
+          "ink": {
+            "O": "E8590C",
+            "Y": "FAB005",
+            "e": "FFF3BF",
+            "y": "FFD43B"
+          },
+          "backdrop": {
+            "A": "FFF3BF",
+            "B": "FAB005",
+            "C": "FFD43B",
+            "D": "E8590C"
+          }
+        },
+        "15": {
+          "name": "Basketball Hoop",
+          "caption": "Nothing but net, if this one drops.",
+          "art": [
+            "AAAkAkAkAkAAAAA",
+            "ABBwwwwwBwBBBwk",
+            "kBBBBBokowBwwwk",
+            "kwwBBooAoowBBwA",
+            "kBwBwkkAkAwBBwA",
+            "kwwBwooACCwBBwk",
+            "kwBBBwokowBBBwk",
+            "kwwwwwBBwwBBwwk",
+            "kkAAkkAkkkAkAkA",
+            "ZZZrrrDrrrDrZZZ",
+            "ZZZBZwZwZBZBZZZ",
+            "ZZZZBZwZwZwZZZZ",
+            "ZZZZBZwZwZwZZZZ",
+            "ZZZZZwZwZwZZZZZ",
+            "ZZZZZwZwZwZZZZZ"
+          ],
+          "ink": {
+            "k": "212529",
+            "o": "FF922B",
+            "r": "E03131",
+            "w": "F8F9FA"
+          },
+          "backdrop": {
+            "A": "212529",
+            "B": "F8F9FA",
+            "C": "FF922B",
+            "D": "E03131",
+            "Z": "2F4585"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-21",
+      "theme": "National Hugging Day; Concorde's first commercial flights (1976)",
+      "puzzles": {
+        "10": {
+          "name": "Koala",
+          "caption": "A koala, nature's most committed hugger, for National Hugging Day.",
+          "art": [
+            ".AaA..Aaa.",
+            "aaPPAABPaa",
+            "aPBAAAaPBA",
+            "aBaaAAAaPa",
+            ".AakAAkaA.",
+            ".AAakkAAA.",
+            ".aAAkCaAa.",
+            ".aAakCaAa.",
+            ".laAAaaal.",
+            "..llllDl.."
+          ],
+          "ink": {
+            "P": "FFC9DE",
+            "a": "868E96",
+            "k": "212529",
+            "l": "DEE2E6"
+          },
+          "backdrop": {
+            "A": "868E96",
+            "B": "FFC9DE",
+            "C": "212529",
+            "D": "DEE2E6"
+          }
+        },
+        "15": {
+          "name": "Supersonic Jet",
+          "caption": "A supersonic jet. The Concorde carried its first paying passengers on this day in 1976.",
+          "art": [
+            "ZZZZZZZwZZZZZZZ",
+            "ZZZZZZZwZZZZZZZ",
+            "ZZZZZZAwAZZZZZZ",
+            "ZZZZZZAkwZZZZZZ",
+            "ZZZZZZwwwZZZZZZ",
+            "ZZZZZlwAAlZZZZZ",
+            "ZZZZZlwAwlZZZZZ",
+            "ZZZZllwAwllZZZZ",
+            "ZZZlllAAwlBlZZZ",
+            "ZZBBBlAAwlBllZZ",
+            "ZBBBBBwAAlBBBlZ",
+            "lBBllawAAaBlBll",
+            "lllaalwAwlCallB",
+            "ZZZCaZwrwZaaZZZ",
+            "ZZZooZZrZZooZZZ"
+          ],
+          "ink": {
+            "a": "868E96",
+            "k": "212529",
+            "l": "DEE2E6",
+            "o": "FF922B",
+            "r": "E03131",
+            "w": "F8F9FA"
+          },
+          "backdrop": {
+            "A": "F8F9FA",
+            "B": "DEE2E6",
+            "C": "868E96",
+            "Z": "339AF0"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-22",
+      "theme": "Answer Your Cat's Questions Day; Full Wolf Moon",
+      "puzzles": {
+        "10": {
+          "name": "Siamese Cat",
+          "caption": "A Siamese cat with a few concerns, for Answer Your Cat's Questions Day.",
+          "art": [
+            "N........A",
+            "NPN....NPN",
+            "APNABBNAPN",
+            "NeeeBBeBBN",
+            "BebNeBNCeB",
+            "BBDNNNAkee",
+            "BBANPPNNBe",
+            "BeNANNAABe",
+            ".eeNANAee.",
+            "..eeBBee.."
+          ],
+          "ink": {
+            "N": "5C3A1E",
+            "P": "FFC9DE",
+            "b": "339AF0",
+            "e": "FFF3BF",
+            "k": "212529"
+          },
+          "backdrop": {
+            "A": "5C3A1E",
+            "B": "FFF3BF",
+            "C": "339AF0",
+            "D": "212529"
+          }
+        },
+        "15": {
+          "name": "Wolf Moon",
+          "caption": "January's full moon, the Wolf Moon, rising over the pines tonight.",
+          "art": [
+            "ZZZZZeeeAAZZZZZ",
+            "ZZZAeeeAAeeeZZZ",
+            "ZweAATTeeAAAeZZ",
+            "ZZeAeTTeeAAeeZZ",
+            "ZAeAeeeAAeTeAAZ",
+            "ZeeeAAAAAAeAAAZ",
+            "ZeeTeAAeeeAAAAZ",
+            "ZeeeAeAeTTeAeeZ",
+            "ZZAAAeAeTTAAGZZ",
+            "ZGeAAAAAAeeGBBZ",
+            "GGGZAAeeeeZGGGZ",
+            "GBGZZZGZZZBBGBG",
+            "GBBBZGGGZGBBGBG",
+            "GBGGGBGBBGBBGBG",
+            "GGBGGGGGGGGBGGG"
+          ],
+          "ink": {
+            "G": "2B6B34",
+            "T": "E9B872",
+            "e": "FFF3BF",
+            "w": "F8F9FA"
+          },
+          "backdrop": {
+            "A": "FFF3BF",
+            "B": "2B6B34",
+            "Z": "1B2A5C"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-23",
+      "theme": "National Handwriting Day; Elizabeth Blackwell earns her M.D. (1849)",
+      "puzzles": {
+        "10": {
+          "name": "Pencil",
+          "caption": "A sharp pencil, warming up for National Handwriting Day.",
+          "art": [
+            ".......pp.",
+            "......pAAp",
+            ".....aaAAp",
+            "....yyaap.",
+            "...CyDCa..",
+            "..yyYyy...",
+            ".TyDyy....",
+            "EETCy.....",
+            "kTT...BB..",
+            "FkBBBB.BGG"
+          ],
+          "ink": {
+            "B": "1864AB",
+            "T": "E9B872",
+            "Y": "FAB005",
+            "a": "868E96",
+            "k": "212529",
+            "p": "F783AC",
+            "y": "FFD43B"
+          },
+          "backdrop": {
+            "A": "F783AC",
+            "C": "FFD43B",
+            "D": "FAB005",
+            "E": "E9B872",
+            "F": "212529",
+            "G": "1864AB"
+          }
+        },
+        "15": {
+          "name": "Stethoscope",
+          "caption": "A stethoscope. Elizabeth Blackwell became America's first woman with a medical degree on this day in 1849.",
+          "art": [
+            "kkk.....kkk....",
+            ".aa.....aa.....",
+            ".aa.....aA.....",
+            ".bb.....bb.....",
+            ".bb.....bb.....",
+            ".bBB...Bbb.....",
+            "..bbb.bBb..aAa.",
+            "...bbbbb..aalaa",
+            "....bBb...alwla",
+            "....bb....Aalaa",
+            "....bb.....aaa.",
+            "....bB......bb.",
+            "....Bbb....BbB.",
+            ".....bbbbbbbb..",
+            "......bbbbbb..."
+          ],
+          "ink": {
+            "a": "868E96",
+            "b": "339AF0",
+            "k": "212529",
+            "l": "DEE2E6",
+            "w": "F8F9FA"
+          },
+          "backdrop": {
+            "A": "868E96",
+            "B": "339AF0"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-24",
+      "theme": "National Peanut Butter Day; gold found at Sutter's Mill (1848)",
+      "puzzles": {
+        "10": {
+          "name": "Peanut Butter",
+          "caption": "A jar of peanut butter, spoon not included, for National Peanut Butter Day.",
+          "art": [
+            ".rrrAArrr.",
+            ".RBBRBRRR.",
+            "..ClllCC..",
+            "tTtttDDDEt",
+            "tFttDDDDnt",
+            "eGeGGGnnee",
+            "eGGGEnEnee",
+            "GeEnnneeGG",
+            "GenEeGeGee",
+            ".tDDtttnE."
+          ],
+          "ink": {
+            "R": "A61E1E",
+            "T": "E9B872",
+            "e": "FFF3BF",
+            "l": "DEE2E6",
+            "n": "7F4F24",
+            "r": "E03131",
+            "t": "C68642"
+          },
+          "backdrop": {
+            "A": "E03131",
+            "B": "A61E1E",
+            "C": "DEE2E6",
+            "D": "C68642",
+            "E": "7F4F24",
+            "F": "E9B872",
+            "G": "FFF3BF"
+          }
+        },
+        "15": {
+          "name": "Pickaxe",
+          "caption": "A pickaxe and a pile of gold. California's gold was found at Sutter's Mill on this day in 1848.",
+          "art": [
+            "...KKKaaA......",
+            ".....Kaaaaann..",
+            "........aaannn.",
+            ".........ennaa.",
+            ".........nnaaa.",
+            "........nnn.aaa",
+            ".......Bnn..aaa",
+            "......nnn....Aa",
+            ".....nnB.....aK",
+            "....nnn......aK",
+            "...nnn........K",
+            "..nnn....yy...K",
+            ".nBn....yYyy...",
+            "nnn....yyyYyyy.",
+            "nn....yYyyyyYyy"
+          ],
+          "ink": {
+            "K": "495057",
+            "Y": "FAB005",
+            "a": "868E96",
+            "e": "FFF3BF",
+            "n": "7F4F24",
+            "y": "FFD43B"
+          },
+          "backdrop": {
+            "A": "868E96",
+            "B": "7F4F24"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-25",
+      "theme": "Burns Night; the first Winter Olympics open (1924)",
+      "puzzles": {
+        "10": {
+          "name": "Scottie Dog",
+          "caption": "A Scottish terrier in a smart red collar, for Burns Night in Scotland.",
+          "art": [
+            "AAkAAAAAAA",
+            "AAkkAAAABA",
+            "AkkBkAAAkB",
+            "kkwBkAAAkA",
+            "BkBBBkkkkA",
+            "KCkrDkBBBA",
+            "KKAykBBBBA",
+            "AAABkkBBkA",
+            "EggkBgkkgg",
+            "EEEkkgkkgE"
+          ],
+          "ink": {
+            "k": "212529",
+            "w": "F8F9FA",
+            "K": "495057",
+            "r": "E03131",
+            "y": "FFD43B",
+            "g": "40A85A"
+          },
+          "backdrop": {
+            "A": "A5D8FF",
+            "B": "212529",
+            "C": "495057",
+            "D": "E03131",
+            "E": "40A85A"
+          }
+        },
+        "15": {
+          "name": "Ice Skate",
+          "caption": "A white ice skate, laced up and ready. The first Winter Olympics opened on this day in 1924.",
+          "art": [
+            "ZZZwwAAAwZZZZZZ",
+            "ZZZwwAAAwaZZZZZ",
+            "ZZZAlwAAaZZZZZZ",
+            "ZZZwlAAAwBZZZZZ",
+            "ZZZwlwAwaZZZZZZ",
+            "ZZZwCwwwwaZZZZZ",
+            "ZZZwAAAAAAaZZZZ",
+            "ZZwwwAAwAAwwAZZ",
+            "ZZwAAAAwAAAAAwZ",
+            "ZZwwwwwwAAwwwwZ",
+            "ZZDnnnDDnnnnnnZ",
+            "ZZZaaZZZZZaBZZZ",
+            "ZZZaBZZZZZaaZZB",
+            "aaaaaaaaaBBaaBa",
+            "SEESESSSSSSSESS"
+          ],
+          "ink": {
+            "S": "D0EBFF",
+            "a": "868E96",
+            "l": "DEE2E6",
+            "n": "7F4F24",
+            "w": "F8F9FA"
+          },
+          "backdrop": {
+            "A": "F8F9FA",
+            "B": "868E96",
+            "C": "DEE2E6",
+            "D": "7F4F24",
+            "E": "D0EBFF",
+            "Z": "339AF0"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-26",
+      "theme": "The Cullinan Diamond found (1905); India's Republic Day",
+      "puzzles": {
+        "10": {
+          "name": "Diamond Ring",
+          "caption": "A sparkling diamond ring. The biggest rough diamond ever, the Cullinan, was found on this day in 1905.",
+          "art": [
+            "...ssAs...",
+            "..sswsbs..",
+            "..bsssbb..",
+            "...bsbb...",
+            "..yybbBy..",
+            ".By....yy.",
+            "yy......yy",
+            "yy......yy",
+            ".yy....yy.",
+            "..yyyyyy.."
+          ],
+          "ink": {
+            "b": "339AF0",
+            "s": "A5D8FF",
+            "w": "F8F9FA",
+            "y": "FFD43B"
+          },
+          "backdrop": {
+            "A": "A5D8FF",
+            "B": "FFD43B"
+          }
+        },
+        "15": {
+          "name": "Peacock",
+          "caption": "A peacock, India's national bird, in full display for Republic Day.",
+          "art": [
+            "......GGA......",
+            "...AGYAGGBAA...",
+            "..GGggCggggGA..",
+            ".GgBgggCgCgYgG.",
+            "AgCCCCBCYggCCgA",
+            "GgCCgCDCbgggCgG",
+            "gBCCYgDDDgYggYC",
+            "ggCCggEbkgCCggg",
+            "ggCgCgDFbCCgCgC",
+            "gYgYggDbDgCYgYg",
+            "gCCgCgDbbgCCCgg",
+            "gggCCCbDDgggCCC",
+            "......bbD......",
+            "......o.o......",
+            "......F.o......"
+          ],
+          "ink": {
+            "G": "2B6B34",
+            "Y": "FAB005",
+            "b": "339AF0",
+            "g": "40A85A",
+            "k": "212529",
+            "o": "FF922B"
+          },
+          "backdrop": {
+            "A": "2B6B34",
+            "B": "FAB005",
+            "C": "40A85A",
+            "D": "339AF0",
+            "E": "212529",
+            "F": "FF922B"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-27",
+      "theme": "National Chocolate Cake Day; Mozart's birthday (1756)",
+      "puzzles": {
+        "10": {
+          "name": "Chocolate Cake",
+          "caption": "A slice of chocolate layer cake with a cherry on top.",
+          "art": [
+            "......rr..",
+            "......rR..",
+            "...NNNNANN",
+            ".NNAAAAAAA",
+            "NNNANNNAAA",
+            "BBBnnnBnnn",
+            "CpppCppCpp",
+            "nnBnnnnBnB",
+            "nnnBnBBBnB",
+            "lllllDDDDD"
+          ],
+          "ink": {
+            "N": "5C3A1E",
+            "R": "A61E1E",
+            "l": "DEE2E6",
+            "n": "7F4F24",
+            "p": "F783AC",
+            "r": "E03131"
+          },
+          "backdrop": {
+            "A": "5C3A1E",
+            "B": "7F4F24",
+            "C": "F783AC",
+            "D": "DEE2E6"
+          }
+        },
+        "15": {
+          "name": "Violin",
+          "caption": "A violin and its bow, tuned up for Mozart's birthday.",
+          "art": [
+            "....AAN......nn",
+            "...BAkNB.....nC",
+            "....AkA......ne",
+            ".....k......n.e",
+            ".....k......n.e",
+            ".....k......n.e",
+            "..DoOkODo...n.e",
+            ".DDoEkEDoo..Fe.",
+            ".DDoOkEoDo.n.e.",
+            "..ooOBOoo..n.e.",
+            "..DkEBOkD..n.e.",
+            ".ookEkOkoo.n.e.",
+            "oDDoGkaDDDDne..",
+            "oooooBoDDoonC..",
+            ".oDooooooo.kB.."
+          ],
+          "ink": {
+            "N": "5C3A1E",
+            "O": "E8590C",
+            "a": "868E96",
+            "e": "FFF3BF",
+            "k": "212529",
+            "n": "7F4F24",
+            "o": "FF922B"
+          },
+          "backdrop": {
+            "A": "5C3A1E",
+            "B": "212529",
+            "C": "FFF3BF",
+            "D": "FF922B",
+            "E": "E8590C",
+            "F": "7F4F24",
+            "G": "868E96"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-28",
+      "theme": "National Blueberry Pancake Day; Pride and Prejudice published (1813)",
+      "puzzles": {
+        "10": {
+          "name": "Blueberry Pancakes",
+          "caption": "A stack of pancakes with butter, blueberries, and plenty of syrup.",
+          "art": [
+            "...byyb...",
+            "..bAyyBb..",
+            ".CnCnCnnn.",
+            "DnnTCDDnnT",
+            "tnEEEttCtt",
+            ".TTDTDTCT.",
+            "ttEtttEtEE",
+            "TTDTDDDTTT",
+            ".EttEttEE.",
+            "FFlllFFlll"
+          ],
+          "ink": {
+            "B": "1864AB",
+            "T": "E9B872",
+            "b": "339AF0",
+            "l": "DEE2E6",
+            "n": "7F4F24",
+            "t": "C68642",
+            "y": "FFD43B"
+          },
+          "backdrop": {
+            "A": "1864AB",
+            "C": "7F4F24",
+            "D": "E9B872",
+            "E": "C68642",
+            "F": "DEE2E6"
+          }
+        },
+        "15": {
+          "name": "Bookshelf",
+          "caption": "A well-loved bookshelf. Pride and Prejudice was published on this day in 1813.",
+          "art": [
+            "AnnnnAAnnnnAAnA",
+            "nrbbZZZYYBZZZgn",
+            "nCDbggEFFvZCrEn",
+            "nrbyEogFYvZCrEA",
+            "nCDDEEEFYvoCrgn",
+            "nCbbEEgYYyorrgn",
+            "nrDDgggFFvorrgn",
+            "nAnAnAnnnnnAnnA",
+            "nZvBZZZgZZEZCZn",
+            "AyBBCZEEgEZZrDn",
+            "nyBBrZZEgZZorbA",
+            "nyGvrrZwHHZoCbA",
+            "AyvvrrZwHwZoCDn",
+            "nyvvrrZHwwZICbn",
+            "nAnnAAnnAnAnnnA"
+          ],
+          "ink": {
+            "Y": "FAB005",
+            "b": "339AF0",
+            "g": "40A85A",
+            "n": "7F4F24",
+            "o": "FF922B",
+            "r": "E03131",
+            "v": "9775FA",
+            "w": "F8F9FA",
+            "y": "FFD43B"
+          },
+          "backdrop": {
+            "A": "7F4F24",
+            "B": "9775FA",
+            "C": "E03131",
+            "D": "339AF0",
+            "E": "40A85A",
+            "F": "FAB005",
+            "G": "FFD43B",
+            "H": "F8F9FA",
+            "I": "FF922B",
+            "Z": "495057"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-29",
+      "theme": "National Puzzle Day; the first car patent (1886)",
+      "puzzles": {
+        "10": {
+          "name": "Jigsaw Puzzle",
+          "caption": "Four pieces, one perfect fit. Happy National Puzzle Day!",
+          "art": [
+            "rArrrBbBBB",
+            "rAAArbrbBb",
+            "ArrAArAbbb",
+            "ryCyrBrbBB",
+            "ArCAAbbBbb",
+            "yyCCyggBDg",
+            "yCygCDBbbg",
+            "CCyggDDggg",
+            "CCygCgDDDg",
+            "CyyCCgDggD"
+          ],
+          "ink": {
+            "b": "339AF0",
+            "g": "40A85A",
+            "r": "E03131",
+            "y": "FFD43B"
+          },
+          "backdrop": {
+            "A": "E03131",
+            "B": "339AF0",
+            "C": "FFD43B",
+            "D": "40A85A"
+          }
+        },
+        "15": {
+          "name": "Vintage Car",
+          "caption": "A vintage car out for a drive. Karl Benz patented his motorcar on this day in 1886.",
+          "art": [
+            ".ttAAtttt......",
+            "ttttttAttA.....",
+            ".t.....t.......",
+            ".t.....t.B.....",
+            ".t..CC.t.s.....",
+            ".t..nn.A.s.....",
+            "DrDDDrrrrrDrDr.",
+            "DDrrDDDDDrDrDry",
+            "DDrErrDrryrrrry",
+            "FFRRRRRRRFRRRR.",
+            ".KKK.......KKK.",
+            "KGKaH.....KaKaH",
+            "KHyKK.GGG.KKEKH",
+            "HaHGK.....KaHaH",
+            ".KKK.......KKH."
+          ],
+          "ink": {
+            "t": "C68642",
+            "s": "A5D8FF",
+            "n": "7F4F24",
+            "r": "E03131",
+            "y": "FFD43B",
+            "R": "A61E1E",
+            "K": "495057",
+            "a": "868E96"
+          },
+          "backdrop": {
+            "A": "C68642",
+            "B": "A5D8FF",
+            "C": "7F4F24",
+            "D": "E03131",
+            "E": "FFD43B",
+            "F": "A61E1E",
+            "G": "868E96",
+            "H": "495057"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-30",
+      "theme": "National Croissant Day; the rooftop concert (1969)",
+      "puzzles": {
+        "10": {
+          "name": "Croissant",
+          "caption": "A golden, flaky croissant for National Croissant Day.",
+          "art": [
+            "...AnTT...",
+            "..TTnAAnT.",
+            ".TAAnAAnTT",
+            "BTTABTTntT",
+            "ABBTAnCCtn",
+            "ATAnnC..tT",
+            "TTTAnt...C",
+            "nBBnt.....",
+            ".TTTC.....",
+            "..Ttt....."
+          ],
+          "ink": {
+            "n": "7F4F24",
+            "T": "E9B872",
+            "t": "C68642"
+          },
+          "backdrop": {
+            "A": "E9B872",
+            "B": "7F4F24",
+            "C": "C68642"
+          }
+        },
+        "15": {
+          "name": "Drum Kit",
+          "caption": "A drum kit, all set up. The Beatles played their rooftop concert on this day in 1969.",
+          "art": [
+            ".YYY.......YYA.",
+            "YYAYAA...YYAAYY",
+            "...a.......a...",
+            "..llBBl.BBlll..",
+            "..rrCCr.rrrCr..",
+            "..rCrrr.rCCrC..",
+            "..lBllBBBBlll..",
+            "...lCrrCrrrl...",
+            "BllrwDwwDwDrllB",
+            "rCrrDDDDDDDrrrr",
+            "rCCrDDwkwDwrCCr",
+            "rrrrwwDwDDwrrrC",
+            "lllrwDwDDDwClBl",
+            "a.a.CwwwDwr.a.a",
+            "a.a..CCCrr..a.a"
+          ],
+          "ink": {
+            "Y": "FAB005",
+            "a": "868E96",
+            "k": "212529",
+            "l": "DEE2E6",
+            "r": "E03131",
+            "w": "F8F9FA"
+          },
+          "backdrop": {
+            "A": "FAB005",
+            "B": "DEE2E6",
+            "C": "E03131",
+            "D": "F8F9FA"
+          }
+        }
+      }
+    },
+    {
+      "date": "2027-01-31",
+      "theme": "Inspire Your Heart with Art Day; Apollo 14 launches (1971)",
+      "puzzles": {
+        "10": {
+          "name": "Paint Palette",
+          "caption": "A painter's palette, ready for Inspire Your Heart with Art Day.",
+          "art": [
+            "...TTATT..",
+            ".ATrrTbbT.",
+            "AAArrABBTT",
+            "TTATTAAATA",
+            "TyCAAATggT",
+            "TyyAAAADDT",
+            "ATAAA..TTT",
+            "AvvTA..TA.",
+            ".vvAATTT..",
+            "..TTTT...."
+          ],
+          "ink": {
+            "T": "E9B872",
+            "b": "339AF0",
+            "g": "40A85A",
+            "r": "E03131",
+            "v": "9775FA",
+            "y": "FFD43B"
+          },
+          "backdrop": {
+            "A": "E9B872",
+            "B": "339AF0",
+            "C": "FFD43B",
+            "D": "40A85A"
+          }
+        },
+        "15": {
+          "name": "Astronaut",
+          "caption": "An astronaut in a gold visor. Apollo 14 lifted off for the Moon on this day in 1971.",
+          "art": [
+            "ZZZZZAAAwwZZZBZ",
+            "ZBZAwwwwAwwAZZZ",
+            "ZZwAaaaCaaCAwZZ",
+            "ZZwaDYDYYYDawZZ",
+            "ZwwaYEEDDDYaAwZ",
+            "ZwwaYeYDDDDawwZ",
+            "ZwAaDYDDDYOawwZ",
+            "ZwAaDDYDYOFaAwZ",
+            "ZZwCCaaCaaaCAZZ",
+            "ZZwwwAwAwAwwwZZ",
+            "ZGAAaaCaaCaAwrZ",
+            "wrwAAwwwwwwAwGA",
+            "AwwwbbbbHGrwwwA",
+            "wAaAHIkkbyywawA",
+            "wAaAAAwwAwwACww"
+          ],
+          "ink": {
+            "O": "E8590C",
+            "Y": "FAB005",
+            "a": "868E96",
+            "b": "339AF0",
+            "e": "FFF3BF",
+            "k": "212529",
+            "r": "E03131",
+            "w": "F8F9FA",
+            "y": "FFD43B"
+          },
+          "backdrop": {
+            "A": "F8F9FA",
+            "B": "FFD43B",
+            "C": "868E96",
+            "D": "FAB005",
+            "E": "FFF3BF",
+            "F": "E8590C",
+            "G": "E03131",
+            "H": "339AF0",
+            "I": "212529",
+            "Z": "1B2A5C"
           }
         }
       }
